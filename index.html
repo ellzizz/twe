@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="greeting">Hi, I'm</p>
+      <h1 class="name">Alex Johnson</h1>
+      <p class="role">Frontend Developer & UI Designer</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+    <div class="hero-image">
+      <div class="avatar">AJ</div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <p>I'm a passionate frontend developer with 3+ years of experience building clean, responsive, and user-friendly web applications. I love turning ideas into beautiful digital experiences.</p>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">React</span>
+        <span class="skill">Figma</span>
+        <span class="skill">Git</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🛒</div>
+        <h3>E-Commerce App</h3>
+        <p>A full-featured online store with cart, checkout, and payment integration.</p>
+        <a href="#" class="btn-sm">View Project</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h3>Dashboard UI</h3>
+        <p>Analytics dashboard with charts, tables, and real-time data visualization.</p>
+        <a href="#" class="btn-sm">View Project</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">✈️</div>
+        <h3>Travel Blog</h3>
+        <p>A responsive travel blog with CMS integration and beautiful gallery layout.</p>
+        <a href="#" class="btn-sm">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form class="contact-form" id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p class="form-msg" id="formMsg"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Alex Johnson. Made with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
